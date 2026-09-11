@@ -5779,22 +5779,22 @@ information.
     gtag('config', 'G-0HVK8TDMCF', { content_group: 'erddap' });
   }
 </script>
-<!-- calcofi.io brand header (https://calcofi.io/brand/v2/): logo -> calcofi.io,
-     product title -> this ERDDAP's root, the product's links, the theme toggle
-     (wired by theme.js). ERDDAP substitutes the &...; entities at render time. -->
+<!-- calcofi.io brand header (https://calcofi.io/brand/v2/): the "CalCOFI.io" lockup -> calcofi.io,
+     the product's own name ("ERDDAP", never "CalCOFI ERDDAP": the lockup says it) -> this ERDDAP's
+     root, the product's links (no calcofi.io link: the lockup is it), the theme toggle (wired by
+     theme.js). ERDDAP substitutes the &...; entities at render time. -->
 <header class="cc-header">
   <a class="cc-home" href="https://calcofi.io" aria-label="CalCOFI.io home">
-    <img class="cc-logo-dark"  src="https://calcofi.io/brand/v2/logo_calcofi_h.svg"       alt="CalCOFI">
-    <img class="cc-logo-light" src="https://calcofi.io/brand/v2/logo_calcofi_h_light.svg" alt="CalCOFI">
+    <img class="cc-logo-dark"  src="https://calcofi.io/brand/v2/logo_calcofi_h.svg"       alt="CalCOFI.io">
+    <img class="cc-logo-light" src="https://calcofi.io/brand/v2/logo_calcofi_h_light.svg" alt="CalCOFI.io">
   </a>
-  <a class="cc-title" href="&erddapUrl;/index.html">CalCOFI ERDDAP <small>&EasierAccessToScientificData;</small></a>
+  <a class="cc-title" href="&erddapUrl;/index.html">ERDDAP <small>&EasierAccessToScientificData;</small></a>
   <span class="cc-spacer"></span>
   <nav class="cc-links">
     <a href="&erddapUrl;/info/index.html">datasets</a>
     <a href="&erddapUrl;/search/index.html">search</a>
     <a href="https://calcofi.io/datasets/">catalog</a>
     <a href="https://calcofi.io/docs/">docs</a>
-    <a href="https://calcofi.io">calcofi.io</a>
     <span class="cc-erddap-login">&loginInfo; | &language;</span>
   </nav>
   <button class="cc-theme-toggle" type="button" aria-label="Toggle dark / light theme">🌓</button>
